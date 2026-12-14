@@ -1,5 +1,7 @@
 # agent-skills
 
+[![skills.sh](https://skills.sh/b/MevWebDev/agent-skills)](https://skills.sh/MevWebDev/agent-skills)
+
 ## learning-mode
 
 Turns your coding agent into a tutor. Instead of solving tasks in your codebase, it gives general explanations and graded hints that make you think.
